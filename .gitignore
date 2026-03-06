@@ -1,0 +1,8 @@
+.env
+.idea/
+.classpath
+.project
+.settings/
+.m2/
+.m2-local/
+target/

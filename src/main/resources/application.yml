@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.example.receptionist: INFO
+    com.example.receptionist.ws: INFO
+    com.example.receptionist.graph: INFO
+    com.example.receptionist.llm: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
